@@ -1,0 +1,6 @@
+@commerce_pulse_api_HostAddress = http://localhost:5111
+
+GET {{commerce_pulse_api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
