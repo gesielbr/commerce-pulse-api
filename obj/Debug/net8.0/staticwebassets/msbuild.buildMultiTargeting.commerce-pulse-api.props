@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\commerce-pulse-api.props" />
-</Project>
