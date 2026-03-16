@@ -17,5 +17,19 @@ namespace api.Controllers
 
             return Ok(response);
         }
+
+        [HttpGet("kpis")]
+        public IActionResult GetKpis()
+        {
+            var response = new
+            {
+                totalRevenue = 128450,
+                orders = 1284,
+                customers = 846,
+                averageTicket = 100.04
+            };
+
+            return Ok(response);
+        }
     }
 }
