@@ -4,7 +4,7 @@ using commerce_pulse_api.Services;
 namespace commerce_pulse_api.Controllers
 {
     [ApiController]
-    [Route("api/[controller]")]
+    [Route("api/sales")]
     public class SalesController : ControllerBase
     {
         private readonly SalesService _salesService;
