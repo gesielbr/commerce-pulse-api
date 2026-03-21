@@ -6,3 +6,10 @@ obj/
 *.dll
 *.exe
 *.pdb
+
+# env files (future-proof)
+.env
+.env.*
+
+# user secrets (.NET)
+secrets.json
