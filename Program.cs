@@ -14,7 +14,6 @@ builder.Services.AddRouting(options =>
     options.LowercaseUrls = true;
 });
 
-
 // Controllers
 builder.Services.AddControllers();
 
@@ -34,16 +33,25 @@ builder.Services.AddCors(options =>
 
 // Swagger / OpenAPI
 builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerGen();
+builder.Services.AddSwaggerGen(options =>
+{
+    options.SwaggerDoc("v1", new()
+    {
+        Title = "Commerce Pulse API",
+        Version = "v1",
+        Description = "E-commerce analytics API for real-time insights"
+    });
+});
 
 var app = builder.Build();
 
 // Swagger
-if (app.Environment.IsDevelopment())
+app.UseSwagger();
+app.UseSwaggerUI(options =>
 {
-    app.UseSwagger();
-    app.UseSwaggerUI();
-}
+    options.SwaggerEndpoint("/swagger/v1/swagger.json", "Commerce Pulse API v1");
+    options.RoutePrefix = "swagger";
+});
 
 app.UseHttpsRedirection();
 
