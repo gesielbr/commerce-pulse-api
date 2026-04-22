@@ -36,6 +36,7 @@ FEATURES
 - Customer behavior insights
 - API-first architecture
 - Scalable backend structure
+- Dockerized backend for portable local and future cloud deployment
 
 ---
 
@@ -74,7 +75,6 @@ FUTURE IMPROVEMENTS
 - Angular admin dashboard
 - Type-safe API client with NSwag
 - Authentication with JWT
-- Docker containerization
 - CI/CD with GitHub Actions
 
 ---
